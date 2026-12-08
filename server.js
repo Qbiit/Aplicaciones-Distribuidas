@@ -4,7 +4,7 @@ const { MongoClient } = require("mongodb");
 const app = express();
 app.use(express.json()); // Middleware para recibir JSON en el body
 
-const uri = "mongodb+srv://isaacunam2021_db_user:97yQKf0cbDGoXdxv@cluster0.ueayuql.mongodb.net/v";
+const uri = "mongodb+srvcluster0.ueayuql.mongodb.net/v";
 const client = new MongoClient(uri);
 
 let collection;
